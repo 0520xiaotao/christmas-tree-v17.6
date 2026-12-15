@@ -6,21 +6,21 @@
 
 | 页面 | 地址 | 说明 |
 | --- | --- | --- |
-| 3D 粒子圣诞树 | https://0520xiaotao.github.io/christmas-tree-v17.6/3d.html | 白金色粒子立体树，金色螺旋光带，可拖动旋转 |
-| 手绘风圣诞树 | https://0520xiaotao.github.io/christmas-tree-v17.6/ | 点击点亮，三套配色，星顶点亮后落雪 |
+| 3D 粒子圣诞树（首页） | https://0520xiaotao.github.io/christmas-tree-v17.6/ | 白金色粒子立体树，金色螺旋光带，可拖动旋转 |
+| 手绘风圣诞树 | https://0520xiaotao.github.io/christmas-tree-v17.6/classic.html | 点击点亮，三套配色，星顶点亮后落雪 |
 
 ## 3D 粒子版怎么玩
 
 - **拖动**旋转视角，**滚轮 / 双指**缩放，松手后自己慢慢转
 - **轻点一下**整棵树会「开一次花」：粒子被弹开，再被弹簧拉回原位
 - 右上角三个点换配色：**星夜**（白金）、**玫瑰粉**、**冰蓝**
-- URL 加参数自定义抬头：`3d.html?to=小明`
+- URL 加参数自定义抬头：`?to=小明`
 
 ## 手绘版怎么玩
 
 - 打开后**轻触圣诞树**点亮，星顶点亮、雪落下、祝福语浮现
 - 右上角三个圆点切换三套配色，树的形状固定不变
-- URL 加参数：`?to=小明`
+- URL 加参数：`classic.html?to=小明`
 
 ## 本地运行
 
@@ -34,8 +34,9 @@ python -m http.server 8000
 
 | 文件 | 说明 |
 | --- | --- |
-| `index.html` | 手绘风页面（约 44 KB） |
-| `3d.html` | 3D 粒子版（约 42 KB） |
+| `index.html` | 3D 粒子版（约 26 KB） |
+| `classic.html` | 手绘风页面（约 44 KB） |
+| `3d.html` | 3D 粒子版旧地址，保留不删（约 26 KB） |
 | `.nojekyll` | 让 Pages 原样输出，不走 Jekyll 构建 |
 
 ## 许可
